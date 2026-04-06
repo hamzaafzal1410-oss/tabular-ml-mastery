@@ -1,0 +1,2 @@
+model,cv_folds,accuracy_mean,accuracy_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std,best_params
+xgboost_tuned_pipeline,5,0.9666045645086166,0.014043397605618147,0.9736343457570822,0.01087527247980204,0.9946430521111163,0.0039566131296859,"{'model__subsample': 0.8, 'model__reg_lambda': 4.0, 'model__n_estimators': 200, 'model__max_depth': 5, 'model__learning_rate': 0.1, 'model__colsample_bytree': 1.0}"

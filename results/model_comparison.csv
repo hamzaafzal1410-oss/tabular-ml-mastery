@@ -1,0 +1,5 @@
+model,cv_folds,accuracy_mean,accuracy_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std,notes,best_params
+leaky_logreg_pipeline,5,0.9982456140350876,0.0039229262763154,0.9986013986013986,0.003127367800699,1.0,0.0,Includes target_copy_leak and non-stratified split,
+fixed_logreg_pipeline,5,0.9736686849868031,0.0185897995768663,0.9794339645403476,0.0142274766270367,0.9953143278274296,0.0059762241384105,Removed leaked feature and used StratifiedKFold,
+xgboost_tuned_pipeline,5,0.9666045645086166,0.0140433976056181,0.9736343457570822,0.010875272479802,0.9946430521111164,0.0039566131296859,,"{'model__subsample': 0.8, 'model__reg_lambda': 4.0, 'model__n_estimators': 200, 'model__max_depth': 5, 'model__learning_rate': 0.1, 'model__colsample_bytree': 1.0}"
+baseline_tree_pipeline,5,0.9244527247321844,0.0211273672900177,0.9400013128071114,0.017084375453767,0.934176191949284,0.0271751260332771,,
